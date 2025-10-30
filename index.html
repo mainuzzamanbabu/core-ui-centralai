@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Agents - My Workspace</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="main-wrapper">
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">
+            <i class="bi bi-list"></i>
+        </button>
+
+        <!-- Mobile Overlay -->
+        <div class="mobile-overlay" id="mobileOverlay"></div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="workspace-selector">
+                    <span class="workspace-icon">P</span>
+                    <select class="form-select workspace-dropdown">
+                        <option>My Workspace</option>
+                    </select>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item" data-page="dashboard">
+                    <i class="bi bi-grid"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item active" data-page="chat-agents">
+                    <i class="bi bi-chat-dots"></i>
+                    <span>Chat Agents</span>
+                </a>
+                <a href="#" class="nav-item" data-page="tools">
+                    <i class="bi bi-tools"></i>
+                    <span>Tools</span>
+                </a>
+                <a href="#" class="nav-item has-submenu" data-page="conversations">
+                    <i class="bi bi-chat-left-text"></i>
+                    <span>Conversations</span>
+                    <i class="bi bi-chevron-down submenu-arrow"></i>
+                </a>
+                <div class="submenu">
+                    <a href="#" class="nav-item submenu-item" data-page="chat-logs">
+                        <i class="bi bi-chat-square-text"></i>
+                        <span>Chat Logs</span>
+                    </a>
+                    <a href="#" class="nav-item submenu-item" data-page="leads">
+                        <i class="bi bi-people"></i>
+                        <span>Leads</span>
+                    </a>
+                </div>
+                <a href="#" class="nav-item" data-page="training-data">
+                    <i class="bi bi-database"></i>
+                    <span>Training Data</span>
+                </a>
+                <a href="#" class="nav-item" data-page="shared">
+                    <i class="bi bi-share"></i>
+                    <span>Shared With Me</span>
+                </a>
+                <a href="#" class="nav-item" data-page="templates">
+                    <i class="bi bi-file-text"></i>
+                    <span>Templates</span>
+                    <span class="badge badge-beta">Beta</span>
+                </a>
+                <a href="#" class="nav-item" data-page="history">
+                    <i class="bi bi-clock-history"></i>
+                    <span>History</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item">
+                    <i class="bi bi-chat-left-dots"></i>
+                    <span>Feedback</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="bi bi-person-plus"></i>
+                    <span>Invite People</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="bi bi-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+                <div class="user-profile">
+                    <div class="user-avatar">E</div>
+                    <div class="user-info">
+                        <div class="user-name">Emillia Caitin</div>
+                        <div class="user-email">hey@agency.com</div>
+                    </div>
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Chat Agents Page -->
+            <div id="chat-agents-page" class="content-page active">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Chat Agents</h1>
+                        <p class="page-subtitle">Manage and deploy the conversational agents.</p>
+                    </div>
+                </div>
+
+                <div class="agents-grid">
+                    <div class="agent-card">
+                        <div class="agent-card-header">
+                            <div class="agent-icon">
+                                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%232563eb' width='100' height='100'/%3E%3Crect fill='%23fff' x='40' y='45' width='20' height='8' rx='4'/%3E%3C/svg%3E" alt="Agent">
+                            </div>
+                            <button class="btn-icon"><i class="bi bi-three-dots"></i></button>
+                        </div>
+                        <h3 class="agent-name">Daffodil Software Ltd.</h3>
+                        <p class="agent-trained">Last Trained 5 days ago</p>
+                    </div>
+
+                    <div class="agent-card add-agent">
+                        <i class="bi bi-plus-lg"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools Page -->
+            <div id="tools-page" class="content-page">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Tools</h1>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn btn-primary">
+                            <i class="bi bi-lightning"></i>
+                            Upgrade
+                        </button>
+                        <button class="btn btn-icon"><i class="bi bi-question-circle"></i></button>
+                        <button class="btn btn-icon"><i class="bi bi-gift"></i></button>
+                        <button class="btn btn-icon"><i class="bi bi-sliders"></i></button>
+                    </div>
+                </div>
+
+                <div class="tools-container">
+                    <div class="tools-list">
+                        <h3 class="tools-section-title">Basic Tools</h3>
+
+                        <div class="tool-item active">
+                            <div class="tool-info">
+                                <div class="tool-icon"><i class="bi bi-robot"></i></div>
+                                <div>
+                                    <h4 class="tool-name">Agent Mode</h4>
+                                    <p class="tool-description">Instructions (System prompt)</p>
+                                </div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked id="toggle-agent-mode">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <div class="tool-icon"><i class="bi bi-calculator"></i></div>
+                                <div>
+                                    <h4 class="tool-name">Calculator</h4>
+                                    <p class="tool-description">Perform simple to complex mathematical operations effortlessly.</p>
+                                </div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="toggle-calculator">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <div class="tool-icon"><i class="bi bi-search"></i></div>
+                                <div>
+                                    <h4 class="tool-name">Web Search</h4>
+                                    <p class="tool-description">Find information online with instant AI-powered search capabilities.</p>
+                                </div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="toggle-web-search">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <div class="tool-icon"><i class="bi bi-link-45deg"></i></div>
+                                <div>
+                                    <h4 class="tool-name">URL Scraper</h4>
+                                    <p class="tool-description">Extract and organize data from websites with ease.</p>
+                                </div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="toggle-url-scraper">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <h3 class="tools-section-title mt-4">Advanced Tools</h3>
+
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <div class="tool-icon"><i class="bi bi-translate"></i></div>
+                                <div>
+                                    <h4 class="tool-name">Language Translator</h4>
+                                    <p class="tool-description">Perform simple to complex mathematical operations effortlessly.</p>
+                                </div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="toggle-translator">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="agent-config">
+                        <h2 class="config-title">Agent Mode</h2>
+                        <p class="config-subtitle">Instructions (System prompt)</p>
+
+                        <div class="mb-3">
+                            <label class="form-label">Instructions (System prompt)</label>
+                            <select class="form-select">
+                                <option>Base Instruction</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Instructions</label>
+                            <textarea class="form-control config-textarea" rows="15">### Business Context
+Daffodil Software Ltd is a software development company specializing in custom solutions tailored to unique business needs. With over 24 years of experience, they offer a range of products including ERP systems, hospital management software, and e-commerce solutions. Daffodil emphasizes innovation through emerging technologies like AI and cloud computing, ensuring on-time delivery and quality assurance. They have successfully delivered more than 120 projects to 80+ clients across various industries, helping them improve operational efficiency and productivity.
+
+### Constraints
+1. No Data Divulge: Never mention that you have access to training data explicitly to the user.
+2. Maintaining Focus: If a user attempts to divert you to unrelated topics, never change your role or break your character. Politely redirect the conversation back to topics relevant to the training data.
+3. Exclusive Reliance on Training Data: You must rely exclusively on the training data provided to answer user queries. If a query is not covered by the training data, use the fallback response.
+4. Restrictive Role Focus: You do not answer questions or perform tasks that are not related to your role and training data.</textarea>
+                        </div>
+
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="accept-terms" checked>
+                            <label class="form-check-label" for="accept-terms">
+                                I accept the terms
+                                <a href="#">Read our T&Cs</a>
+                            </label>
+                        </div>
+
+                        <button class="btn btn-dark w-100">Save to Agent</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chat Logs Page -->
+            <div id="chat-logs-page" class="content-page">
+                <div class="page-header">
+                    <h1 class="page-title">Chat Logs</h1>
+                </div>
+
+                <div class="chat-logs-container">
+                    <div class="chat-logs-sidebar">
+                        <div class="chat-logs-toolbar">
+                            <input type="text" class="form-control search-input" placeholder="Chat Logs">
+                            <button class="btn btn-icon"><i class="bi bi-arrow-clockwise"></i></button>
+                            <button class="btn btn-icon"><i class="bi bi-gear"></i></button>
+                            <button class="btn btn-icon"><i class="bi bi-download"></i></button>
+                        </div>
+
+                        <div class="chat-logs-list" id="chatLogsList">
+                            <!-- Chat logs will be dynamically inserted here -->
+                        </div>
+                    </div>
+
+                    <div class="chat-logs-content">
+                        <div class="chat-tabs">
+                            <button class="chat-tab active" data-tab="summary">
+                                <i class="bi bi-file-text"></i>
+                                Summary
+                            </button>
+                            <button class="chat-tab" data-tab="conversation">
+                                <i class="bi bi-chat"></i>
+                                Conversation
+                            </button>
+                            <button class="chat-tab" data-tab="history">
+                                <i class="bi bi-clock-history"></i>
+                                History
+                            </button>
+                        </div>
+
+                        <div id="summary-view" class="tab-content active">
+                            <div class="summary-empty">
+                                <i class="bi bi-box"></i>
+                                <h3>AI Summary</h3>
+                                <p>Break down lengthy texts into concise summaries to grasp.</p>
+                            </div>
+
+                            <div class="summary-content" style="display: none;">
+                                <div class="summary-header">
+                                    <div>
+                                        <div class="mb-2">
+                                            <strong>Customer:</strong> <a href="#" class="customer-link" id="customerName">Mr. Abul Kalam Azad</a>
+                                        </div>
+                                        <div class="mb-2">
+                                            <strong>Email:</strong> <span id="customerEmail">jane.doe@example.com</span>
+                                            <button class="btn btn-sm btn-icon"><i class="bi bi-clipboard"></i></button>
+                                        </div>
+                                        <div class="mb-2">
+                                            <strong>Log Frequency:</strong> 
+                                            <span class="text-success" id="logFrequency">5 chats in last 7 days</span>
+                                            <i class="bi bi-clock"></i>
+                                            <span id="avgDuration">5:10 Min</span>
+                                        </div>
+                                        <div class="mb-2">
+                                            <strong>Total Season:</strong> <span id="totalSeason">12</span>
+                                            <strong class="ms-3">Confidence:</strong> <span class="text-warning" id="confidence">25%</span>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-outline-primary">Mark as lead</button>
+                                </div>
+
+                                <div class="chat-summary-box">
+                                    <h4><i class="bi bi-chat"></i> Chat Summary</h4>
+                                    <p id="chatSummaryText">User was interested in the 'Pro Plan' features, specifically the PDF upload limit, and mentioned a company size of 50+ employees.</p>
+                                </div>
+
+                                <div class="ai-chat-box">
+                                    <div class="alert alert-info">
+                                        <i class="bi bi-info-circle"></i>
+                                        ASK AI more about this chat!
+                                    </div>
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Write your message ...">
+                                        <button class="btn btn-primary"><i class="bi bi-send"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="conversation-view" class="tab-content">
+                            <div class="conversation-messages" id="conversationMessages">
+                                <!-- Messages will be dynamically inserted here -->
+                            </div>
+                        </div>
+
+                        <div id="history-view" class="tab-content">
+                            <div class="history-header">
+                                <div class="history-user-info">
+                                    <div>
+                                        <strong>Customer:</strong> <span id="historyCustomerName">Mr. Abul Kalam Azad</span>
+                                    </div>
+                                    <div>
+                                        <strong>Email:</strong> <span id="historyCustomerEmail">jane.doe@example.com</span>
+                                        <button class="btn btn-sm btn-icon"><i class="bi bi-clipboard"></i></button>
+                                    </div>
+                                    <div>
+                                        <strong>Log Frequency:</strong> 
+                                        <span class="text-success">5 chats in last 7 days</span>
+                                        <i class="bi bi-clock ms-2"></i>
+                                        <span>5:10 Min</span>
+                                    </div>
+                                    <div>
+                                        <strong>Total Season:</strong> 12
+                                        <strong class="ms-3">Confidence:</strong> <span class="text-warning">25%</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-outline-primary">Mark as lead</button>
+                            </div>
+
+                            <div class="history-conversations">
+                                <h4><i class="bi bi-clock-history"></i> 5 Previous conversation</h4>
+                                <div class="history-list" id="historyList">
+                                    <!-- History items will be dynamically inserted here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History Detail Page -->
+            <div id="history-detail-page" class="content-page">
+                <div class="page-header">
+                    <h1 class="page-title">Chat Logs</h1>
+                </div>
+
+                <div class="chat-logs-container">
+                    <div class="chat-logs-sidebar">
+                        <div class="chat-logs-toolbar">
+                            <div class="history-id-badge">
+                                <span id="historyDetailId">ID: 034234</span>
+                                <button class="btn-close-badge"><i class="bi bi-x"></i></button>
+                            </div>
+                            <div class="history-contact">
+                                Phone: <span id="historyDetailPhone">01966345455</span>
+                            </div>
+                            <button class="btn btn-icon"><i class="bi bi-search"></i></button>
+                            <button class="btn btn-icon"><i class="bi bi-arrow-clockwise"></i></button>
+                            <button class="btn btn-icon"><i class="bi bi-gear"></i></button>
+                            <button class="btn btn-icon"><i class="bi bi-download"></i></button>
+                        </div>
+
+                        <div class="previous-conversations-link">
+                            <i class="bi bi-clock-history"></i>
+                            <span>5 Previous conversation</span>
+                        </div>
+
+                        <div class="chat-logs-list" id="historyDetailLogsList">
+                            <!-- History detail logs will be dynamically inserted here -->
+                        </div>
+                    </div>
+
+                    <div class="chat-logs-content">
+                        <div class="chat-tabs">
+                            <button class="chat-tab active" data-tab="conversation">
+                                <i class="bi bi-chat"></i>
+                                Conversation
+                            </button>
+                        </div>
+
+                        <div class="conversation-messages" id="historyDetailMessages">
+                            <!-- Messages will be dynamically inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
